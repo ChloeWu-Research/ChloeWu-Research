@@ -23,7 +23,6 @@
   </tr>
 </table>
 
-*Exploring how AI can make better, safer, and more reliable decisions.*
 
 </div>
 
