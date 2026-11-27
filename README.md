@@ -50,20 +50,6 @@ Studying **Modeling, Optimization, Decision and Organization (MODO)** at **Unive
 
 </div>
 
-
-<p><strong>🌌 RESEARCH INTERESTS</strong></p>
-
-<div align="center">
-
-![Trustworthy AI](https://img.shields.io/badge/Trustworthy_AI-5B8CFF?style=for-the-badge)
-![Preference](https://img.shields.io/badge/Preference_Learning-00C2A8?style=for-the-badge)
-![Robustness](https://img.shields.io/badge/Robustness_%26_Uncertainty-FFB703?style=for-the-badge)
-
-![Human AI](https://img.shields.io/badge/Human--AI_Decision-5B8CFF?style=for-the-badge)
-![Decision](https://img.shields.io/badge/Reliable_Decision_Making-00C2A8?style=for-the-badge)
-
-</div>
-
 <p><strong>🧩 TECH STACK</strong></p>
 
 <div align="center">
