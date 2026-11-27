@@ -22,8 +22,6 @@
   </tr>
 </table>
 
-*Exploring how AI can make better, safer, and more reliable decisions.*
-
 </div>
 
 <p><strong>👋 ABOUT ME</strong></p>
