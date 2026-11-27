@@ -1,202 +1,108 @@
 
 <div align="center">
 
-<img src="https://api.iconify.design/pixelarticons/computer.svg?color=%23A78BFA" width="100" alt="Pixel Computer"/>
+<img src="assets/pixel-robot.svg" width="112" alt="Pixel robot" />
 
-# ⋆｡°✩ Chloe Wu ✩°｡⋆
+# Chloe Wu
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&height=65&lines=Welcome+to+my+research+lab!;Computer+Science+Student;Exploring+Trustworthy+AI;Optimization+%2B+Decision+Theory;Future+Researcher...+Loading" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3000&pause=1000&color=4285F4&center=true&vCenter=true&width=650&height=58&lines=Welcome+to+my+research+lab!;Trustworthy+AI;Decision+Theory+%2B+Optimization;Always+learning..." alt="Welcome to my research lab" />
 
-![Status](https://img.shields.io/badge/STATUS-RESEARCH_MODE-A78BFA?style=for-the-badge)
-![Location](https://img.shields.io/badge/LOCATION-PARIS-F5B7CF?style=for-the-badge)
-![Level](https://img.shields.io/badge/LEVEL-MASTER_2-9DDCC4?style=for-the-badge)
+![Research mode](https://img.shields.io/badge/RESEARCH-MODE-4285F4?style=flat-square)
+![Paris](https://img.shields.io/badge/PARIS-EA4335?style=flat-square)
+![M2](https://img.shields.io/badge/MASTER_2-FBBC05?style=flat-square)
+![Status](https://img.shields.io/badge/LEARNING-34A853?style=flat-square)
 
-*Building a world where AI makes better, safer, and more reliable decisions.*
-
-✦　　✧　　✦　　✧　　✦
+*Exploring how AI can make safer and more reliable decisions.*
 
 </div>
 
-## 💻 TERMINAL
+## 💻 Terminal
 
-```bash
-chloe@research-lab:~$ whoami
+<p align="center">
+  <img src="assets/terminal.svg" width="880" alt="Chloe Wu — M2 Computer Science, MODO, Decision track at Université Paris Dauphine – PSL" />
+</p>
 
-> Chloe Wu
-
-chloe@research-lab:~$ cat profile.json
-
-{
-    "location": "Paris, France",
-    "university": "Université Paris Dauphine – PSL",
-    "degree": "Master 2 in Computer Science",
-    "program": "MODO",
-    "specialization": "Decision",
-    "research": [
-        "Trustworthy AI",
-        "Decision Theory",
-        "Mathematical Optimization"
-    ],
-    "status": "Learning & Exploring"
-}
-
-chloe@research-lab:~$ ./init_research.sh
-
-[ OK ] Artificial Intelligence
-[ OK ] Mathematical Optimization
-[ OK ] Decision Theory
-[ >> ] Research portfolio loading...
-
-chloe@research-lab:~$ _
-```
-
-## 🌌 RESEARCH UNIVERSE
+## 🌐 Research Universe
 
 <div align="center">
 
-![AI](https://img.shields.io/badge/Trustworthy_AI-C4B5FD?style=for-the-badge)
-![Robust](https://img.shields.io/badge/Robust_Machine_Learning-F9A8D4?style=for-the-badge)
-![Human](https://img.shields.io/badge/Human--AI_Decision-99F6E4?style=for-the-badge)
-![Preference](https://img.shields.io/badge/Preference_Learning-C4B5FD?style=for-the-badge)
-![Alignment](https://img.shields.io/badge/AI_Alignment-F9A8D4?style=for-the-badge)
-![Uncertainty](https://img.shields.io/badge/Decision_under_Uncertainty-99F6E4?style=for-the-badge)
-![Optimization](https://img.shields.io/badge/Multiobjective_Optimization-C4B5FD?style=for-the-badge)
+![Trustworthy AI](https://img.shields.io/badge/Trustworthy_AI-4285F4?style=for-the-badge)
+![Robust ML](https://img.shields.io/badge/Robust_Machine_Learning-EA4335?style=for-the-badge)
+![Human AI](https://img.shields.io/badge/Human--AI_Decision-FBBC05?style=for-the-badge)
+![Preference](https://img.shields.io/badge/Preference_Learning-34A853?style=for-the-badge)
+![Alignment](https://img.shields.io/badge/AI_Alignment-4285F4?style=for-the-badge)
+![Uncertainty](https://img.shields.io/badge/Decision_under_Uncertainty-EA4335?style=for-the-badge)
+![Optimization](https://img.shields.io/badge/Multiobjective_Optimization-34A853?style=for-the-badge)
 
 </div>
 
-## 🎓 ACADEMIC JOURNEY
+## 🎓 Academic Journey
 
-```text
-📁 Université Paris Dauphine – PSL
-│
-├── 📂 Master 2 in Computer Science
-│   ├── Program: MODO
-│   ├── Modeling, Optimization, Decision and Organization
-│   ├── Specialization: Decision
-│   └── 2026 – Present
-│
-└── 📂 Master 1 in Computer Science
-    ├── Program: IDD
-    └── Computer Science, Decision and Data
-```
+**Université Paris Dauphine – PSL, France**
 
-## 🧩 TECH STACK
+- 🔵 **M2 Computer Science · MODO** · `2026–Present`  
+  Modeling, Optimization, Decision and Organization  
+  Track: Decision
+
+- 🟢 **M1 Computer Science · IDD**  
+  Computer Science, Decision and Data
+
+## 🧩 Technical Focus
 
 <div align="center">
 
-**〈 Programming 〉**
+**Programming & Machine Learning**
 
-![Python](https://img.shields.io/badge/Python-29243E?style=for-the-badge&logo=python&logoColor=FFD43B)
-![Java](https://img.shields.io/badge/Java-29243E?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-4285F4?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-EA4335?style=for-the-badge&logo=openjdk&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-FBBC05?style=for-the-badge&logo=pytorch&logoColor=202124)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-34A853?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-**〈 Machine Learning 〉**
+**Scientific Computing**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-29243E?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-29243E?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![NumPy](https://img.shields.io/badge/NumPy-4285F4?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-EA4335?style=for-the-badge&logo=pandas&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-34A853?style=for-the-badge&logo=scipy&logoColor=white)
 
-**〈 Scientific Computing 〉**
+**Mathematical Toolkit**
 
-![NumPy](https://img.shields.io/badge/NumPy-29243E?style=for-the-badge&logo=numpy&logoColor=93C5FD)
-![Pandas](https://img.shields.io/badge/Pandas-29243E?style=for-the-badge&logo=pandas&logoColor=F9A8D4)
-![SciPy](https://img.shields.io/badge/SciPy-29243E?style=for-the-badge&logo=scipy&logoColor=C4B5FD)
-
-**〈 Mathematical Toolkit 〉**
-
-![OR](https://img.shields.io/badge/Operations_Research-C4B5FD?style=flat-square)
-![MP](https://img.shields.io/badge/Mathematical_Programming-F9A8D4?style=flat-square)
-![Graph](https://img.shields.io/badge/Graph_Theory-99F6E4?style=flat-square)
-![Decision](https://img.shields.io/badge/Decision_Theory-C4B5FD?style=flat-square)
-![Probability](https://img.shields.io/badge/Probability-F9A8D4?style=flat-square)
-
-**〈 Development Environment 〉**
-
-![Git](https://img.shields.io/badge/Git-29243E?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-29243E?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-29243E?style=for-the-badge&logo=jupyter&logoColor=F37626)
-![LaTeX](https://img.shields.io/badge/LaTeX-29243E?style=for-the-badge&logo=latex&logoColor=99F6E4)
+![OR](https://img.shields.io/badge/Operations_Research-4285F4?style=flat-square)
+![MP](https://img.shields.io/badge/Mathematical_Programming-EA4335?style=flat-square)
+![Graph](https://img.shields.io/badge/Graph_Theory-FBBC05?style=flat-square)
+![Decision](https://img.shields.io/badge/Decision_Theory-34A853?style=flat-square)
+![Probability](https://img.shields.io/badge/Probability-4285F4?style=flat-square)
 
 </div>
 
-## 📂 PROJECT DIRECTORY
+## 📂 Project Directory
 
-```text
-chloe@research-lab:~/projects$ ls
-
-📁 robust-human-preference-learning/
-📁 wikipedia-revert-prediction/
-📁 multiobjective-decision-making/
-📁 machine-learning-for-optimization/
-
-> Research portfolio under development...
-```
-
-| Project | Research Area |
+| Project | Research area |
 | :--- | :--- |
-| 🔮 Uncertainty-Aware and Robust Human Preference Learning | Trustworthy AI |
-| 📚 Wikipedia Revert Prediction | Machine Learning |
-| 🧩 Multiobjective Decision-Making under Uncertainty | Decision & Optimization |
-| 🤖 Machine Learning for Optimization | AI & Operations Research |
+| 🔵 Uncertainty-Aware and Robust Human Preference Learning | Trustworthy AI |
+| 🔴 Wikipedia Revert Prediction | Machine Learning |
+| 🟡 Multiobjective Decision-Making under Uncertainty | Decision & Optimization |
+| 🟢 Machine Learning for Optimization | AI & Operations Research |
 
-## 🧪 CURRENTLY EXPLORING
+*Research portfolio under development. Includes planned projects.*
 
-```python
-research_interests = [
-    "Uncertainty Quantification",
-    "Robust Optimization",
-    "Explainable AI",
-    "Human Preference Modeling",
-    "Reliable AI Decision Systems"
-]
+## 🧪 Currently Exploring
 
-while True:
-    learn()
-    explore()
-    experiment()
-    improve()
-```
+`Uncertainty Quantification` · `Robust Optimization` · `Explainable AI` · `Human Preference Modeling` · `Reliable AI Decision Systems`
 
-## 🚀 NEXT MISSION
+## 🚀 Next Mission
 
-```text
-╔══════════════════════════════════════════╗
-║          RESEARCH ROADMAP               ║
-╚══════════════════════════════════════════╝
+🔵 **Current:** Master 2 & building my research portfolio  
 
-[ CURRENT MISSION ]
+🔴 **Next:** Seeking a research internship starting in March 2027  
 
-> Master 2 in Computer Science
-> Research & Academic Projects
-> Building My Research Portfolio
-
-[ NEXT MISSION ]
-
-> Research Internship
-> Starting March 2027
-
-[ LONG-TERM MISSION ]
-
-> PhD in Trustworthy AI
-> Reliability, Robustness & Human-Centered AI
-
-[ SYSTEM STATUS ]
-
-> Research mode: ACTIVE
-> Curiosity: UNLIMITED
-> Adventure: IN PROGRESS...
-```
+🟢 **Long-term:** PhD in Trustworthy AI — reliability, robustness and human-centered decision making
 
 <div align="center">
 
-<img src="https://api.iconify.design/pixelarticons/laptop.svg?color=%23F9A8D4" width="85" alt="Pixel Laptop"/>
+🔵 🔴 🟡 🟢
 
-### ✧ Thanks for visiting my little research universe! ✧
-
-`System online. Curiosity never sleeps.`
+**System online. Curiosity never sleeps.**
 
 *Stay curious. Keep learning. Keep exploring.*
-
-♡　　★　　♡　　★　　♡
-
-![Profile Views](https://komarev.com/ghpvc/?username=ChloeWu-Research&color=a78bfa&style=flat-square&label=VISITORS)
 
 </div>
