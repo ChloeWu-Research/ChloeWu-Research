@@ -30,7 +30,7 @@
 
 
 <p align="center">
-  <strong> Studing in Modeling, Optimization, Decision and Organization (MODO) · Decision Making</strong><br>
+  <strong> M2 student in Modeling, Optimization, Decision and Organization (MODO) · Decision Making</strong><br>
 </p>
 
 <p align="center">
