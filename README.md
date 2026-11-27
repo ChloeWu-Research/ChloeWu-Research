@@ -57,75 +57,40 @@
 
 </div>
 
+
 <p><strong>🧩 TECH STACK</strong></p>
 
 <div align="center">
 
 <p><strong>〈 Programming & Machine Learning 〉</strong></p>
 
-<table>
-<tr>
-<td align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.png" width="48" alt="Python"/><br>
-  <sub><b>Python</b></sub>
-</td>
-<td width="28"></td>
-<td align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.png" width="48" alt="Java"/><br>
-  <sub><b>Java</b></sub>
-</td>
-<td width="28"></td>
-<td align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.png" width="48" alt="PyTorch"/><br>
-  <sub><b>PyTorch</b></sub>
-</td>
-<td width="28"></td>
-<td align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.png" width="48" alt="Scikit-learn"/><br>
-  <sub><b>Scikit-learn</b></sub>
-</td>
-</tr>
-</table>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" title="Python" alt="Python"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" title="Java" alt="Java"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="45" title="PyTorch" alt="PyTorch"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="45" title="Scikit-learn" alt="Scikit-learn"/>
+</p>
 
-<br>
+<p>
+  <sub>Python &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Java &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; PyTorch &nbsp;&nbsp;&nbsp;&nbsp; Scikit-learn</sub>
+</p>
 
 <p><strong>〈 Scientific Computing & Tools 〉</strong></p>
 
-<table>
-<tr>
-<td align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.png" width="48" alt="NumPy"/><br>
-  <sub><b>NumPy</b></sub>
-</td>
-<td width="24"></td>
-<td align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.png" width="48" alt="Pandas"/><br>
-  <sub><b>Pandas</b></sub>
-</td>
-<td width="24"></td>
-<td align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.png" width="48" alt="Git"/><br>
-  <sub><b>Git</b></sub>
-</td>
-<td width="24"></td>
-<td align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.png" width="48" alt="Jupyter"/><br>
-  <sub><b>Jupyter</b></sub>
-</td>
-<td width="24"></td>
-<td align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.png" width="48" alt="LaTeX"/><br>
-  <sub><b>LaTeX</b></sub>
-</td>
-</tr>
-</table>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="45" title="NumPy" alt="NumPy"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="45" title="Pandas" alt="Pandas"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" title="Git" alt="Git"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="45" title="Jupyter" alt="Jupyter"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" width="45" title="LaTeX" alt="LaTeX"/>
+</p>
+
+<p>
+  <sub>NumPy &nbsp;&nbsp;&nbsp;&nbsp; Pandas &nbsp;&nbsp;&nbsp;&nbsp; Git &nbsp;&nbsp;&nbsp;&nbsp; Jupyter &nbsp;&nbsp;&nbsp;&nbsp; LaTeX</sub>
+</p>
 
 </div>
-<p><strong>📂 SELECTED PROJECTS</strong></p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
 
 **🔮 Trustworthy Preference Learning**
 
