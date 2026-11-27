@@ -28,7 +28,7 @@
 
 </div>
 
-### ABOUT ME
+<p><strong> 🤔 ABOUT ME</strong></p>
 
 Studying **Modeling, Optimization, Decision and Organization (MODO)** at **Université Paris Dauphine–PSL**, specializing in Decision Making.
 
