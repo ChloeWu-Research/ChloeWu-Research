@@ -3,7 +3,10 @@
 
 <img src="./pixel-cat-walk.gif" width="260" alt="My little GitHub pet"/>
 
-<sub>Meet my little GitHub pet — keeping me company while I code and explore AI.</sub>
+<sub>🐾 Meet my little GitHub pet — keeping me company while I code and explore AI.</sub>
+
+</div>
+
 
 # ✦ Chloe Wu ✦
 
