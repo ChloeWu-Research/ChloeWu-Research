@@ -28,7 +28,6 @@
 
 </div>
 
-<p><strong> 🤔 About me </strong></p>
 
 M2 student in **Modeling, Optimization, Decision and Organization (MODO)** at **Université Paris Dauphine–PSL**, specializing in Decision Making.
 
