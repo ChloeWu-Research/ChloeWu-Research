@@ -31,10 +31,11 @@ M2 student in **Modeling, Optimization, Decision and Organization (MODO)** at **
 
 ![Trustworthy AI](https://img.shields.io/badge/Trustworthy_AI-5B8CFF?style=for-the-badge)
 ![Preference](https://img.shields.io/badge/Preference_Learning-00C2A8?style=for-the-badge)
-![Human AI](https://img.shields.io/badge/Human--AI_Decision-FFB703?style=for-the-badge)
+![Robustness](https://img.shields.io/badge/Robustness_%26_Uncertainty-FFB703?style=for-the-badge)
 
-![Robustness](https://img.shields.io/badge/Robustness_%26_Uncertainty-5B8CFF?style=for-the-badge)
+![Human AI](https://img.shields.io/badge/Human--AI_Decision-5B8CFF?style=for-the-badge)
 ![Decision](https://img.shields.io/badge/Reliable_Decision_Making-00C2A8?style=for-the-badge)
+
 
 </div>
 
@@ -93,7 +94,7 @@ Exploring differentiable optimization, unfolded solvers, and graph neural networ
 
 Predicting edit reverts using machine learning on imbalanced data.
 
-![ML](https://img.shields.io/badge/Scikit--learn_%7C_ML-FFB703?style=flat-square)
+![ML](https://img.shields.io/badge/Scikit--learn_%7C_ML-5B8CFF?style=flat-square)
 
 <sub>Academic Project</sub>
 
@@ -104,7 +105,7 @@ Predicting edit reverts using machine learning on imbalanced data.
 
 Exploring multiobjective optimization and decision-making under uncertainty.
 
-![Optimization](https://img.shields.io/badge/Optimization_%7C_Decision-5B8CFF?style=flat-square)
+![Optimization](https://img.shields.io/badge/Optimization_%7C_Uncertainty-FFB703?style=flat-square)
 
 <sub>Planned · Independent Project</sub>
 
