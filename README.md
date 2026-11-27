@@ -28,11 +28,17 @@
 
 </div>
 
-<p><strong> 🤔 ABOUT ME</strong></p>
+<p align="center">
+  <strong> Modeling, Optimization, Decision and Organization (MODO) · Decision Making</strong><br>
+  <sub>Université Paris Dauphine–PSL</sub>
+</p>
 
-Studying **Modeling, Optimization, Decision and Organization (MODO)** at **Université Paris Dauphine–PSL**, specializing in Decision Making.
+<p align="center">
+  🚀 Seeking a 5–6 month research internship from March 2027,
+  with the goal of pursuing a PhD.
+</p>
 
-🚀 Seeking a **5–6 month research internship from March 2027**, with the long-term goal of pursuing a PhD.
+</div>
 
 <p><strong>🌌 RESEARCH INTERESTS</strong></p>
 
