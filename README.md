@@ -4,7 +4,7 @@
 
 <sub>🐾 Meet my little GitHub pet and unofficial research assistant.</sub>
 
-<p><strong>✦ Hi there! I'm Chloe Wu ✦</strong></p>
+<p><strong>✦ 👋 Hi there! I'm Chloe Wu ✦</strong></p>
 
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=5B8CFF&center=true&vCenter=true&width=680&height=65&lines=Curiosity+Drives+Research;Learning+to+Think+in+Algorithms;From+Questions+to+Discoveries;Small+Steps%2C+Big+Ideas" alt="Typing SVG"/>
@@ -28,12 +28,11 @@
 
 </div>
 
+### ABOUT ME
 
-M2 student in **Modeling, Optimization, Decision and Organization (MODO)** at **Université Paris Dauphine–PSL**, specializing in Decision Making.
+Studying **Modeling, Optimization, Decision and Organization (MODO)** at **Université Paris Dauphine–PSL**, specializing in Decision Making.
 
-🔬 Interested in trustworthy AI and reliable decision-making.
-
-🚀 Seeking a research internship starting in March 2027, with the goal of pursuing a PhD.
+🚀 Seeking a **5–6 month research internship from March 2027**, with the long-term goal of pursuing a PhD.
 
 <p><strong>🌌 RESEARCH INTERESTS</strong></p>
 
