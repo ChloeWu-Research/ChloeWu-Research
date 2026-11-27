@@ -6,6 +6,10 @@
 
 <p><strong>✦ 👋 Hi! I'm Chloe Wu ✦</strong></p>
 
+
+</div>
+
+<p><strong>ABOUT ME</strong></p>
 <table align="center">
   <tr>
     <td align="center">
@@ -20,10 +24,6 @@
     </td>
   </tr>
 </table>
-
-</div>
-
-<p><strong>👋 ABOUT ME</strong></p>
 
 M2 student in **Modeling, Optimization, Decision and Organization (MODO)** at **Université Paris Dauphine–PSL**, specializing in Decision Making.
 
