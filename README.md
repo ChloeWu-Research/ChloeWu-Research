@@ -9,9 +9,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=5B8CFF&center=true&vCenter=true&width=680&height=65&lines=Welcome+to+my+research+lab!;Computer+Science+Student;Exploring+Trustworthy+AI;Optimization+%2B+Decision+Theory;Always+Learning...+Always+Curious" alt="Typing SVG"/>
 
-![Status](https://img.shields.io/badge/STATUS-RESEARCH_MODE-5B8CFF?style=for-the-badge&labelColor=1F2937)
-![Location](https://img.shields.io/badge/LOCATION-PARIS-FFB703?style=for-the-badge&labelColor=1F2937)
-![Level](https://img.shields.io/badge/LEVEL-MASTER_2-00C2A8?style=for-the-badge&labelColor=1F2937)
+
+<p align="center">
+  🔬 Research Mode &nbsp;·&nbsp;
+  📍 Paris, France &nbsp;·&nbsp;
+  🎓 Master 2
+</p>
+
 
 *Exploring how AI can make better, safer, and more reliable decisions.*
 
