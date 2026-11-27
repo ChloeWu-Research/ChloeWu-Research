@@ -1,5 +1,5 @@
 
-# Hi, I'm Mingge 👋
+# Hi, I'm Chloe WU 👋
 
 Master's student in Computer Science at Université Paris Dauphine – PSL, specializing in Modeling, Optimization, Decision and Organization (MODO).
 
