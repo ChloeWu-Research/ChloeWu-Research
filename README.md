@@ -29,14 +29,17 @@
 </div>
 
 <p align="center">
-  <strong> Modeling, Optimization, Decision and Organization (MODO) · Decision Making</strong><br>
+  <strong> Modeling, Optimization, Decision and Organization (MODO) · Decision Track</strong>
+  <br>
+  <sub>Modeling, Optimization, Decision and Organization</sub>
+  <br>
   <sub>Université Paris Dauphine–PSL</sub>
 </p>
 
 <p align="center">
-  🚀 Seeking a 5–6 month research internship from March 2027,
-  with the goal of pursuing a PhD.
+  <sub>🚀 Seeking a 5–6 month research internship from March 2027 · Aspiring PhD researcher</sub>
 </p>
+
 
 </div>
 
