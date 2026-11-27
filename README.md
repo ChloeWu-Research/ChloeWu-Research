@@ -22,7 +22,7 @@ My research interests lie at the intersection of Artificial Intelligence, Decisi
   - Modeling, Optimization, Decision and Organization (MODO)
   - Specialization: Decision
 
-- **Master 1 in Computer Science (2024–2026)**
+- **Master 1 in Computer Science (2025–2026)**
   - Computer Science, Decision and Data (IDD)
 
 ## 💻 Technical Focus
