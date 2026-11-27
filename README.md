@@ -5,7 +5,7 @@
 
 <sub>🐾 Meet my little GitHub pet — keeping me company while I code.</sub>
 
-# ✦ Chloe Wu ✦
+<p><strong>✦ Chloe Wu ✦</strong></p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=5B8CFF&center=true&vCenter=true&width=680&height=65&lines=Welcome+to+my+research+lab!;Computer+Science+Student;Exploring+Trustworthy+AI;Optimization+%2B+Decision+Theory;Always+Learning...+Always+Curious" alt="Typing SVG"/>
 
@@ -17,7 +17,7 @@
 
 </div>
 
-## 👋 ABOUT ME
+<p><strong>👋 ABOUT ME</strong></p>
 
 I'm a Master's student in Computer Science at **Université Paris Dauphine – PSL**, specializing in **Modeling, Optimization, Decision and Organization (MODO)**.
 
@@ -25,7 +25,7 @@ My research interests lie at the intersection of **Artificial Intelligence, Deci
 
 I'm particularly interested in building reliable and robust AI systems that support human decision making under uncertainty.
 
-## 🌌 RESEARCH UNIVERSE
+<p><strong>🌌 RESEARCH UNIVERSE</strong></p>
 
 <div align="center">
 
@@ -42,7 +42,7 @@ I'm particularly interested in building reliable and robust AI systems that supp
 
 </div>
 
-## 🎓 ACADEMIC JOURNEY
+<p><strong>🎓 ACADEMIC JOURNEY</strong></p>
 
 **Université Paris Dauphine – PSL, France**
 
@@ -55,7 +55,7 @@ I'm particularly interested in building reliable and robust AI systems that supp
 
 - Computer Science, Decision and Data (IDD)
 
-## 🧩 TECH STACK
+<p><strong>🧩 TECH STACK</strong></p>
 
 <div align="center">
 
@@ -92,13 +92,13 @@ I'm particularly interested in building reliable and robust AI systems that supp
 
 </div>
 
-## 📂 RESEARCH & ACADEMIC PROJECTS
+<p><strong>📂 RESEARCH & ACADEMIC PROJECTS</strong></p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🔮 Robust Human Preference Learning
+**🔮 Robust Human Preference Learning**
 
 Uncertainty-aware and robust approaches to human preference learning.
 
@@ -108,7 +108,7 @@ Uncertainty-aware and robust approaches to human preference learning.
 </td>
 <td width="50%" valign="top">
 
-### 📚 Wikipedia Revert Prediction
+**📚 Wikipedia Revert Prediction**
 
 Machine learning approaches to predicting Wikipedia edit reverts.
 
@@ -120,7 +120,7 @@ Machine learning approaches to predicting Wikipedia edit reverts.
 <tr>
 <td width="50%" valign="top">
 
-### 🧩 Multiobjective Decision-Making
+**🧩 Multiobjective Decision-Making**
 
 Exploring multiobjective optimization and decision making under uncertainty.
 
@@ -130,7 +130,7 @@ Exploring multiobjective optimization and decision making under uncertainty.
 </td>
 <td width="50%" valign="top">
 
-### 🤖 Machine Learning for Optimization
+**🤖 Machine Learning for Optimization**
 
 Exploring the intersection of machine learning and operations research.
 
@@ -143,7 +143,7 @@ Exploring the intersection of machine learning and operations research.
 
 *Research portfolio under development. Includes planned projects.*
 
-## 🧪 CURRENTLY EXPLORING
+<p><strong>🧪 CURRENTLY EXPLORING</strong></p>
 
 <div align="center">
 
@@ -156,7 +156,7 @@ Exploring the intersection of machine learning and operations research.
 
 </div>
 
-## 🚀 RESEARCH ROADMAP
+<p><strong>🚀 RESEARCH ROADMAP</strong></p>
 
 | Stage | Mission |
 | :--- | :--- |
@@ -172,7 +172,7 @@ My long-term research goal is to contribute to **reliable, robust, and human-cen
 <img src="https://api.iconify.design/pixelarticons/heart.svg?color=%2300C2A8" width="20" alt="Pixel heart"/>
 <img src="https://api.iconify.design/pixelarticons/heart.svg?color=%23FFB703" width="20" alt="Pixel heart"/>
 
-### Thanks for visiting my little research universe!
+<p><strong>Thanks for visiting my little research universe!</strong></p>
 
 *Stay curious. Keep learning. Keep exploring.*
 
