@@ -30,7 +30,7 @@
 
 
 <p align="center">
-  <strong>MODO · Decision Making</strong><br>
+  <strong>Modeling, Optimization, Decision and Organization (MODO) · Decision Making</strong><br>
   <sub>Université Paris Dauphine–PSL</sub>
 </p>
 
