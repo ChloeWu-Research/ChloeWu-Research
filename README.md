@@ -8,9 +8,6 @@
 
 <div align="center">
 
-
-<div align="center">
-
 <p><strong>✦ Chloe Wu ✦</strong></p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=5B8CFF&center=true&vCenter=true&width=680&height=65&lines=Welcome+to+my+research+lab!;Optimization+%2B+Decision+Theory;Always+Learning...+Always+Curious" alt="Typing SVG"/>
