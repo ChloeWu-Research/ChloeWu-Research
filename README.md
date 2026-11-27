@@ -1,5 +1,5 @@
 
-# Hi, I'm Chloe WU 👋
+# Hi, I'm Chloe Wu 👋
 
 Master's student in Computer Science at Université Paris Dauphine – PSL, specializing in Modeling, Optimization, Decision and Organization (MODO).
 
