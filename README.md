@@ -7,16 +7,20 @@
 <p><strong>✦ Chloe Wu ✦</strong></p>
 
 
-<p align="center">
-  🔬 Research Mode &nbsp;·&nbsp;
-  📍 Paris, France &nbsp;·&nbsp;
-  🎓 Master 2
-</p>
-
-
-![Status](https://img.shields.io/badge/STATUS-RESEARCH_MODE-5B8CFF?style=for-the-badge&labelColor=1F2937)
-![Location](https://img.shields.io/badge/LOCATION-PARIS-FFB703?style=for-the-badge&labelColor=1F2937)
-![Level](https://img.shields.io/badge/LEVEL-MASTER_2-00C2A8?style=for-the-badge&labelColor=1F2937)
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%235B8CFF" width="18" alt="Research"/>
+      <strong>Research Mode</strong>
+      &nbsp;&nbsp;•&nbsp;&nbsp;
+      <img src="https://api.iconify.design/lucide/map-pin.svg?color=%2300C2A8" width="18" alt="Location"/>
+      <strong>Paris, France</strong>
+      &nbsp;&nbsp;•&nbsp;&nbsp;
+      <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23FFB703" width="18" alt="Level"/>
+      <strong>Master 2</strong>
+    </td>
+  </tr>
+</table>
 
 *Exploring how AI can make better, safer, and more reliable decisions.*
 
