@@ -1,54 +1,29 @@
 
 <div align="center">
 
-<img src="https://api.iconify.design/pixelarticons/computer.svg?color=%235B8CFF" width="88" alt="Pixel Computer"/>
+<img src="https://raw.githubusercontent.com/Jesseovo/PaperCash/main/docs/assets/pixel-cat-walk.gif" width="260" alt="My little walking pixel cat"/>
 
-# ⋆｡°✦ CHLOE WU ✦°｡⋆
+<sub>Meet my little GitHub pet — keeping me company while I code and explore AI.</sub>
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=5B8CFF&center=true&vCenter=true&width=680&height=65&lines=Welcome+to+my+research+lab!;Computer+Science+Student;Exploring+Trustworthy+AI;Optimization+%2B+Decision+Theory;Future+Researcher...+Loading" alt="Typing SVG"/>
+# ✦ Chloe Wu ✦
 
-![Status](https://img.shields.io/badge/STATUS-RESEARCH_MODE-5B8CFF?style=for-the-badge)
-![Location](https://img.shields.io/badge/LOCATION-PARIS-FFB703?style=for-the-badge)
-![Level](https://img.shields.io/badge/LEVEL-MASTER_2-00C2A8?style=for-the-badge)
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=5B8CFF&center=true&vCenter=true&width=680&height=65&lines=Welcome+to+my+research+lab!;Computer+Science+Student;Exploring+Trustworthy+AI;Optimization+%2B+Decision+Theory;Always+Learning...+Always+Curious" alt="Typing SVG"/>
 
-*Building a world where AI makes better, safer, and more reliable decisions.*
+![Status](https://img.shields.io/badge/STATUS-RESEARCH_MODE-5B8CFF?style=for-the-badge&labelColor=1F2937)
+![Location](https://img.shields.io/badge/LOCATION-PARIS-FFB703?style=for-the-badge&labelColor=1F2937)
+![Level](https://img.shields.io/badge/LEVEL-MASTER_2-00C2A8?style=for-the-badge&labelColor=1F2937)
 
-✦　✧　✦　✧　✦
+*Exploring how AI can make better, safer, and more reliable decisions.*
 
 </div>
 
-## 💻 TERMINAL
+## 👋 ABOUT ME
 
-```bash
-chloe@research-lab:~$ whoami
+I'm a Master's student in Computer Science at **Université Paris Dauphine – PSL**, specializing in **Modeling, Optimization, Decision and Organization (MODO)**.
 
-> Chloe Wu
+My research interests lie at the intersection of **Artificial Intelligence, Decision Theory, and Mathematical Optimization**.
 
-chloe@research-lab:~$ cat profile.json
-
-{
-    "location": "Paris, France",
-    "university": "Université Paris Dauphine – PSL",
-    "degree": "Master 2 in Computer Science",
-    "program": "MODO",
-    "specialization": "Decision",
-    "research": [
-        "Trustworthy AI",
-        "Decision Theory",
-        "Mathematical Optimization"
-    ],
-    "status": "Learning & Exploring"
-}
-
-chloe@research-lab:~$ ./init_research.sh
-
-[ OK ] Artificial Intelligence
-[ OK ] Mathematical Optimization
-[ OK ] Decision Theory
-[ >> ] Research portfolio loading...
-
-chloe@research-lab:~$ _
-```
+I'm particularly interested in building reliable and robust AI systems that support human decision making under uncertainty.
 
 ## 🌌 RESEARCH UNIVERSE
 
@@ -56,30 +31,29 @@ chloe@research-lab:~$ _
 
 ![Trustworthy AI](https://img.shields.io/badge/Trustworthy_AI-5B8CFF?style=for-the-badge)
 ![Reliable AI](https://img.shields.io/badge/Reliable_AI-00C2A8?style=for-the-badge)
-![Robust ML](https://img.shields.io/badge/Robust_Machine_Learning-FFB703?style=for-the-badge)
-![Human AI](https://img.shields.io/badge/Human--AI_Decision-5B8CFF?style=for-the-badge)
-![Preference](https://img.shields.io/badge/Preference_Learning-00C2A8?style=for-the-badge)
-![Alignment](https://img.shields.io/badge/AI_Alignment-FFB703?style=for-the-badge)
-![Uncertainty](https://img.shields.io/badge/Decision_under_Uncertainty-5B8CFF?style=for-the-badge)
+![Robust ML](https://img.shields.io/badge/Robust_Machine_Learning-5B8CFF?style=for-the-badge)
+
+![Human AI](https://img.shields.io/badge/Human--AI_Decision-00C2A8?style=for-the-badge)
+![Preference](https://img.shields.io/badge/Preference_Learning-FFB703?style=for-the-badge)
+![Alignment](https://img.shields.io/badge/AI_Alignment-5B8CFF?style=for-the-badge)
+
+![Uncertainty](https://img.shields.io/badge/Decision_under_Uncertainty-FFB703?style=for-the-badge)
 ![Optimization](https://img.shields.io/badge/Multiobjective_Optimization-00C2A8?style=for-the-badge)
 
 </div>
 
 ## 🎓 ACADEMIC JOURNEY
 
-```text
-📁 Université Paris Dauphine – PSL
-│
-├── 📂 Master 2 in Computer Science
-│   ├── Program: MODO
-│   ├── Modeling, Optimization, Decision and Organization
-│   ├── Specialization: Decision
-│   └── 2026 – Present
-│
-└── 📂 Master 1 in Computer Science
-    ├── Program: IDD
-    └── Computer Science, Decision and Data
-```
+**Université Paris Dauphine – PSL, France**
+
+🔹 **Master 2 in Computer Science** · `2026–Present`
+
+- Modeling, Optimization, Decision and Organization (MODO)
+- Specialization: Decision
+
+🔹 **Master 1 in Computer Science**
+
+- Computer Science, Decision and Data (IDD)
 
 ## 🧩 TECH STACK
 
@@ -118,25 +92,54 @@ chloe@research-lab:~$ _
 
 </div>
 
-## 📂 PROJECT DIRECTORY
+## 📂 RESEARCH & ACADEMIC PROJECTS
 
-```text
-chloe@research-lab:~/projects$ ls
+<table>
+<tr>
+<td width="50%" valign="top">
 
-📁 robust-human-preference-learning/
-📁 wikipedia-revert-prediction/
-📁 multiobjective-decision-making/
-📁 machine-learning-for-optimization/
+### 🔮 Robust Human Preference Learning
 
-> Research portfolio under development...
-```
+Uncertainty-aware and robust approaches to human preference learning.
 
-| Project | Research Area |
-| :--- | :--- |
-| 🔹 Uncertainty-Aware and Robust Human Preference Learning | Trustworthy AI |
-| 🔸 Wikipedia Revert Prediction | Machine Learning |
-| 🔹 Multiobjective Decision-Making under Uncertainty | Decision & Optimization |
-| 🔸 Machine Learning for Optimization | AI & Operations Research |
+![Research](https://img.shields.io/badge/Trustworthy_AI-5B8CFF?style=flat-square)
+![Preference](https://img.shields.io/badge/Preference_Learning-00C2A8?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 📚 Wikipedia Revert Prediction
+
+Machine learning approaches to predicting Wikipedia edit reverts.
+
+![ML](https://img.shields.io/badge/Machine_Learning-5B8CFF?style=flat-square)
+![Data](https://img.shields.io/badge/Data_Science-FFB703?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧩 Multiobjective Decision-Making
+
+Exploring multiobjective optimization and decision making under uncertainty.
+
+![Optimization](https://img.shields.io/badge/Optimization-00C2A8?style=flat-square)
+![Decision](https://img.shields.io/badge/Decision_Theory-5B8CFF?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Machine Learning for Optimization
+
+Exploring the intersection of machine learning and operations research.
+
+![ML](https://img.shields.io/badge/Machine_Learning-5B8CFF?style=flat-square)
+![OR](https://img.shields.io/badge/Operations_Research-FFB703?style=flat-square)
+
+</td>
+</tr>
+</table>
 
 *Research portfolio under development. Includes planned projects.*
 
@@ -147,61 +150,34 @@ chloe@research-lab:~/projects$ ls
 ![UQ](https://img.shields.io/badge/Uncertainty_Quantification-5B8CFF?style=flat-square)
 ![RO](https://img.shields.io/badge/Robust_Optimization-00C2A8?style=flat-square)
 ![XAI](https://img.shields.io/badge/Explainable_AI-FFB703?style=flat-square)
+
 ![Preference](https://img.shields.io/badge/Human_Preference_Modeling-5B8CFF?style=flat-square)
 ![Reliable AI](https://img.shields.io/badge/Reliable_AI_Decision_Systems-00C2A8?style=flat-square)
 
 </div>
 
-```python
-while True:
-    learn()
-    explore()
-    experiment()
-    improve()
-```
+## 🚀 RESEARCH ROADMAP
 
-## 🚀 NEXT MISSION
+| Stage | Mission |
+| :--- | :--- |
+| 🔵 **Now** | Master 2 in Computer Science & building my research portfolio |
+| 🟢 **Next** | Research internship starting in March 2027 |
+| 🟡 **Long-term** | Pursuing a PhD in Trustworthy AI |
 
-```text
-╔══════════════════════════════════════════╗
-║          RESEARCH ROADMAP                ║
-╚══════════════════════════════════════════╝
-
-[ CURRENT MISSION ]
-
-> Master 2 in Computer Science
-> Research & Academic Projects
-> Building My Research Portfolio
-
-[ NEXT MISSION ]
-
-> Research Internship
-> Starting March 2027
-
-[ LONG-TERM MISSION ]
-
-> PhD in Trustworthy AI
-> Reliability, Robustness & Human-Centered AI
-
-[ SYSTEM STATUS ]
-
-> Research mode: ACTIVE
-> Curiosity: UNLIMITED
-> Adventure: IN PROGRESS...
-```
+My long-term research goal is to contribute to **reliable, robust, and human-centered AI systems**.
 
 <div align="center">
 
-<img src="https://api.iconify.design/pixelarticons/computer.svg?color=%2300C2A8" width="72" alt="Pixel Computer"/>
+<img src="https://api.iconify.design/pixelarticons/heart.svg?color=%235B8CFF" width="20" alt="Pixel heart"/>
+<img src="https://api.iconify.design/pixelarticons/heart.svg?color=%2300C2A8" width="20" alt="Pixel heart"/>
+<img src="https://api.iconify.design/pixelarticons/heart.svg?color=%23FFB703" width="20" alt="Pixel heart"/>
 
-### ✦ Thanks for visiting my research universe! ✦
-
-`SYSTEM ONLINE // RESEARCH MODE ACTIVATED`
+### Thanks for visiting my little research universe!
 
 *Stay curious. Keep learning. Keep exploring.*
 
-✦　✧　✦　✧　✦
-
 ![Profile Views](https://komarev.com/ghpvc/?username=ChloeWu-Research&color=5B8CFF&style=flat-square&label=VISITORS)
+
+<sub>Pixel cat animation: <a href="https://github.com/Jesseovo/PaperCash">PaperCash</a>.</sub>
 
 </div>
