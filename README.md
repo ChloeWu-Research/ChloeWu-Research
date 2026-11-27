@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="./pixel-cat-walk.gif" width="260" alt="My little GitHub pet"/>
@@ -43,18 +44,18 @@ M2 student in **Modeling, Optimization, Decision and Organization (MODO)** at **
 
 **〈 Programming & Machine Learning 〉**
 
-![Python](https://img.shields.io/badge/Python-1F2937?style=for-the-badge&logo=python&logoColor=FFD43B)
-![Java](https://img.shields.io/badge/Java-1F2937?style=for-the-badge&logo=openjdk&logoColor=5B8CFF)
-![PyTorch](https://img.shields.io/badge/PyTorch-1F2937?style=for-the-badge&logo=pytorch&logoColor=FF6B35)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1F2937?style=for-the-badge&logo=scikitlearn&logoColor=FFB703)
+![Python](https://img.shields.io/badge/Python-EEF2F7?style=for-the-badge&logo=python&logoColor=3776AB)
+![Java](https://img.shields.io/badge/Java-EEF2F7?style=for-the-badge&logo=openjdk&logoColor=5B8CFF)
+![PyTorch](https://img.shields.io/badge/PyTorch-EEF2F7?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-EEF2F7?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
 
 **〈 Scientific Computing & Tools 〉**
 
-![NumPy](https://img.shields.io/badge/NumPy-1F2937?style=for-the-badge&logo=numpy&logoColor=5B8CFF)
-![Pandas](https://img.shields.io/badge/Pandas-1F2937?style=for-the-badge&logo=pandas&logoColor=00C2A8)
-![Git](https://img.shields.io/badge/Git-1F2937?style=for-the-badge&logo=git&logoColor=F05032)
-![Jupyter](https://img.shields.io/badge/Jupyter-1F2937?style=for-the-badge&logo=jupyter&logoColor=F37626)
-![LaTeX](https://img.shields.io/badge/LaTeX-1F2937?style=for-the-badge&logo=latex&logoColor=00C2A8)
+![NumPy](https://img.shields.io/badge/NumPy-EEF2F7?style=for-the-badge&logo=numpy&logoColor=5B8CFF)
+![Pandas](https://img.shields.io/badge/Pandas-EEF2F7?style=for-the-badge&logo=pandas&logoColor=00A896)
+![Git](https://img.shields.io/badge/Git-EEF2F7?style=for-the-badge&logo=git&logoColor=F05032)
+![Jupyter](https://img.shields.io/badge/Jupyter-EEF2F7?style=for-the-badge&logo=jupyter&logoColor=F37626)
+![LaTeX](https://img.shields.io/badge/LaTeX-EEF2F7?style=for-the-badge&logo=latex&logoColor=008080)
 
 </div>
 
