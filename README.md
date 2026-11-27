@@ -4,7 +4,7 @@
 
 <sub>🐾 Meet my little GitHub pet and unofficial research assistant.</sub>
 
-<p><strong>✦ Chloe Wu ✦</strong></p>
+<p><strong>✦ Hi there! I'm Chloe Wu ✦</strong></p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=5B8CFF&center=true&vCenter=true&width=680&height=65&lines=Welcome+to+my+research+lab!;Computer+Science+Student;Exploring+Trustworthy+AI;Optimization+%2B+Decision+Theory;Always+Learning...+Always+Curious" alt="Typing SVG"/>
 
@@ -27,7 +27,7 @@
 
 </div>
 
-<p><strong>👋 Hi! I'm Chloe Wu</strong></p>
+<p><strong> About me </strong></p>
 
 M2 student in **Modeling, Optimization, Decision and Organization (MODO)** at **Université Paris Dauphine–PSL**, specializing in Decision Making.
 
