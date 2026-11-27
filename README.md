@@ -91,6 +91,11 @@
 
 </div>
 
+<p><strong>📂 SELECTED PROJECTS</strong></p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 **🔮 Trustworthy Preference Learning**
 
@@ -120,7 +125,7 @@ Exploring differentiable optimization, unfolded solvers, and graph neural networ
 
 Predicting edit reverts using machine learning on imbalanced data.
 
-![ML](https://img.shields.io/badge/Scikit--learn_%7C_ML-5B8CFF?style=flat-square)
+![ML](https://img.shields.io/badge/Scikit--learn_%7C_ML-FFB703?style=flat-square)
 
 <sub>Academic Project</sub>
 
@@ -131,7 +136,7 @@ Predicting edit reverts using machine learning on imbalanced data.
 
 Exploring multiobjective optimization and decision-making under uncertainty.
 
-![Optimization](https://img.shields.io/badge/Optimization_%7C_Uncertainty-FFB703?style=flat-square)
+![Optimization](https://img.shields.io/badge/Optimization_%7C_Decision-5B8CFF?style=flat-square)
 
 <sub>Planned · Independent Project</sub>
 
