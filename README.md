@@ -57,7 +57,7 @@
 </div>
 
 
-<p><strong>🧩 TECH STACK</strong></p>
+<p><strong> 🔧 TECH STACK</strong></p>
 
 <div align="center">
 
