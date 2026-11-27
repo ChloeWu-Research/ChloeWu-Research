@@ -18,11 +18,11 @@ My research interests lie at the intersection of Artificial Intelligence, Decisi
 
 **Université Paris Dauphine – PSL, France**
 
-- **Master 2 in Computer Science (2026–2027)**
+- **Master 2 in Computer Science (2026–Present)**
   - Modeling, Optimization, Decision and Organization (MODO)
   - Specialization: Decision
 
-- **Master 1 in Computer Science (2025–2026)**
+- **Master 1 in Computer Science **
   - Computer Science, Decision and Data (IDD)
 
 ## 💻 Technical Focus
