@@ -17,7 +17,7 @@
       <strong>Research Mode</strong>
       &nbsp;&nbsp;•&nbsp;&nbsp;
       <img src="https://api.iconify.design/lucide/map-pin.svg?color=%2300C2A8" width="18" alt="Location"/>
-      <strong>Paris, France</strong>
+      <strong>Université Paris Dauphine–PSL</strong>
       &nbsp;&nbsp;•&nbsp;&nbsp;
       <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23FFB703" width="18" alt="Level"/>
       <strong>Master 2</strong>
@@ -30,8 +30,7 @@
 
 
 <p align="center">
-  <strong>Modeling, Optimization, Decision and Organization (MODO) · Decision Making</strong><br>
-  <sub>Université Paris Dauphine–PSL</sub>
+  <strong> Studing in Modeling, Optimization, Decision and Organization (MODO) · Decision Making</strong><br>
 </p>
 
 <p align="center">
