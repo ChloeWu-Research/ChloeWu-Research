@@ -6,25 +6,6 @@
 
 <p><strong>✦ 👋 Hi! I'm Chloe Wu ✦</strong></p>
 
-
-</div>
-
-<p><strong>ABOUT ME</strong></p>
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%235B8CFF" width="18" alt="Research"/>
-      <strong>Research Mode</strong>
-      &nbsp;&nbsp;•&nbsp;&nbsp;
-      <img src="https://api.iconify.design/lucide/map-pin.svg?color=%2300C2A8" width="18" alt="Location"/>
-      <strong>Paris, France</strong>
-      &nbsp;&nbsp;•&nbsp;&nbsp;
-      <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23FFB703" width="18" alt="Level"/>
-      <strong>Master 2</strong>
-    </td>
-  </tr>
-</table>
-
 M2 student in **Modeling, Optimization, Decision and Organization (MODO)** at **Université Paris Dauphine–PSL**, specializing in Decision Making.
 
 🔬 Interested in trustworthy AI and reliable decision-making.
