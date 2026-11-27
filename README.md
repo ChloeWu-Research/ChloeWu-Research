@@ -19,7 +19,7 @@
 
 <p><strong>👋 ABOUT ME</strong></p>
 
-M2 student in **Modelling, Optimization and Decision** at **Université Paris Dauphine–PSL**, specializing in Decision Science.
+M2 student in **Modeling, Optimization, Decision and Organization (MODO)** at **Université Paris Dauphine–PSL**, specializing in Decision Making.
 
 🔬 Interested in trustworthy AI and reliable decision-making.
 
