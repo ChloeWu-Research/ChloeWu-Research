@@ -8,6 +8,9 @@
 
 <div align="center">
 
+
+<div align="center">
+
 <p><strong>✦ Chloe Wu ✦</strong></p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=5B8CFF&center=true&vCenter=true&width=680&height=65&lines=Welcome+to+my+research+lab!;Optimization+%2B+Decision+Theory;Always+Learning...+Always+Curious" alt="Typing SVG"/>
@@ -33,6 +36,20 @@
 Studying **Modeling, Optimization, Decision and Organization (MODO)** at **Université Paris Dauphine–PSL**.
 
 🚀 Seeking a 5–6 month research internship starting in March 2027, with the goal of pursuing a PhD.
+
+<p><strong>🌌 RESEARCH INTERESTS</strong></p>
+
+<div align="center">
+
+![Trustworthy AI](https://img.shields.io/badge/Trustworthy_AI-5B8CFF?style=for-the-badge)
+![Preference](https://img.shields.io/badge/Preference_Learning-00C2A8?style=for-the-badge)
+![Robustness](https://img.shields.io/badge/Robustness_%26_Uncertainty-FFB703?style=for-the-badge)
+
+![Human AI](https://img.shields.io/badge/Human--AI_Decision-5B8CFF?style=for-the-badge)
+![Decision](https://img.shields.io/badge/Reliable_Decision_Making-00C2A8?style=for-the-badge)
+
+</div>
+
 
 <p><strong>🌌 RESEARCH INTERESTS</strong></p>
 
