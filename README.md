@@ -6,6 +6,7 @@
 <sub>🐾 Meet my little GitHub pet and unofficial research assistant.</sub>
 
 
+
 <div align="center">
 
 <p><strong>✦ Chloe Wu ✦</strong></p>
@@ -28,13 +29,13 @@
 
 </div>
 
-<p><strong>👋 ABOUT ME</strong></p>
+### 👋 ABOUT ME
 
 Studying **Modeling, Optimization, Decision and Organization (MODO)** at **Université Paris Dauphine–PSL**.
 
 🚀 Seeking a 5–6 month research internship starting in March 2027, with the goal of pursuing a PhD.
 
-<p><strong>🌌 RESEARCH INTERESTS</strong></p>
+### 🌌 RESEARCH INTERESTS
 
 <div align="center">
 
@@ -46,6 +47,7 @@ Studying **Modeling, Optimization, Decision and Organization (MODO)** at **Unive
 ![Decision](https://img.shields.io/badge/Reliable_Decision_Making-00C2A8?style=for-the-badge)
 
 </div>
+
 
 <p><strong>🧩 TECH STACK</strong></p>
 
