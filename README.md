@@ -34,15 +34,14 @@
 </p>
 
 
-
 <h3>🔧 TECH STACK</h3>
 <hr>
 
 <table width="100%">
 <tr>
-<td width="40%" valign="top" align="left">
+<td width="50%" valign="top" align="left">
 
-<strong>Programming & Machine Learning</strong>
+<sub><strong>01 / PROGRAMMING & ML</strong></sub>
 
 <p>
 <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/python.png" height="38" title="Python" alt="Python"/>
@@ -52,9 +51,9 @@
 </p>
 
 </td>
-<td width="60%" valign="top" align="left">
+<td width="50%" valign="top" align="left">
 
-<strong>Scientific Computing & Tools</strong>
+<sub><strong>02 / SCIENTIFIC COMPUTING & TOOLS</strong></sub>
 
 <p>
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/NumPy_logo_2020.svg/330px-NumPy_logo_2020.svg.png" height="30" title="NumPy" alt="NumPy"/>
@@ -67,7 +66,6 @@
 </td>
 </tr>
 </table>
-
 
 
 <h3> 💻 SELECTED PROJECTS</h3>
