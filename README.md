@@ -40,6 +40,7 @@ My research interests lie at the intersection of trustworthy AI and decision sci
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/python.png" height="20" align="absmiddle" alt="Python" title="Python">&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/java.png" height="20" align="absmiddle" alt="Java" title="Java">
   &emsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <strong>ML &amp; Data</strong>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pytorch.png" height="20" align="absmiddle" alt="PyTorch" title="PyTorch">&nbsp;
   <img src="https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/doc/logos/scikit-learn-logo.png" height="20" align="absmiddle" alt="scikit-learn" title="scikit-learn">&nbsp;
