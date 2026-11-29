@@ -20,7 +20,7 @@
 </p>
 
 <div>
-<div>
+<div align="left">
   <strong>🔬 RESEARCH INTERESTS</strong><br>
   <img src="https://placehold.co/1200x10/D0D7DE/D0D7DE/png"
        width="100%" height="1" align="top" alt="">
