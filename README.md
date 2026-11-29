@@ -55,9 +55,11 @@
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/LaTeX_logo.svg/330px-LaTeX_logo.svg.png" height="20" align="absmiddle" alt="LaTeX" title="LaTeX">
 </p>
 
-</details>
-<p><strong> 💻 SELECTED PROJECTS<strong><p>
-<hr>
+<div align="left">
+  <strong>💻 SELECTED PROJECTS</strong><br>
+  <img src="https://placehold.co/1200x10/D0D7DE/D0D7DE/png"
+       width="100%" height="1" align="top" alt="">
+</div>
 
 <table>
 <tr>
