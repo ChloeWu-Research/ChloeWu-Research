@@ -23,21 +23,6 @@
 </div>
 
 
-<h3 align="left">🌌 RESEARCH INTERESTS</h3>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Trustworthy_AI-5B8CFF?style=for-the-badge" alt="Trustworthy AI"/>
-  <img src="https://img.shields.io/badge/Preference_Learning-00C2A8?style=for-the-badge" alt="Preference Learning"/>
-  <img src="https://img.shields.io/badge/Robustness_%26_Uncertainty-FFB703?style=for-the-badge" alt="Robustness & Uncertainty"/>
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Human--AI_Decision-5B8CFF?style=for-the-badge" alt="Human-AI Decision"/>
-  <img src="https://img.shields.io/badge/Reliable_Decision_Making-00C2A8?style=for-the-badge" alt="Reliable Decision Making"/>
-</p>
-
-
-
 <h3>🌌 RESEARCH INTERESTS</h3>
 
 <p align="left">
