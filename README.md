@@ -118,7 +118,6 @@ My research interests lie at the intersection of trustworthy AI and decision sci
 
 **Thanks for visiting my little research universe!**
 
-*Stay curious. Keep building.*
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ChloeWu-Research&color=5B8CFF&style=flat-square&label=VISITORS)
 
