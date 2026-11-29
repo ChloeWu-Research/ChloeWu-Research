@@ -33,7 +33,7 @@
   <img src="https://img.shields.io/badge/Reliable_Decision_Making-00C2A8?style=flat-square" alt="Reliable Decision Making"/>
 </p>
 
-<p><strong>🔧 TECHNICAL SKILLS</strong></p>
+<p><strong>🔧 TECH STACK</strong></p>
 <hr>
 
 <p>
