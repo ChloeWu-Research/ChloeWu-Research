@@ -36,35 +36,39 @@
   <img src="https://img.shields.io/badge/Reliable_Decision_Making-00C2A8?style=for-the-badge" alt="Reliable Decision Making"/>
 </p>
 
-<h3 align="left">🛠️ TECH STACK</h3>
 
-<p align="left"><strong>〈 Programming & Machine Learning 〉</strong></p>
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" title="Python" alt="Python"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" title="Java" alt="Java"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="45" title="PyTorch" alt="PyTorch"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="45" title="Scikit-learn" alt="Scikit-learn"/>
-</p>
+<h3>🌌 RESEARCH INTERESTS</h3>
 
 <p align="left">
-  <sub>Python &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Java &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; PyTorch &nbsp;&nbsp;&nbsp;&nbsp; Scikit-learn</sub>
+  <img src="https://img.shields.io/badge/Trustworthy_AI-5B8CFF?style=flat-square" alt="Trustworthy AI"/>
+  <img src="https://img.shields.io/badge/Preference_Learning-00C2A8?style=flat-square" alt="Preference Learning"/>
+  <img src="https://img.shields.io/badge/Robustness_%26_Uncertainty-FFB703?style=flat-square" alt="Robustness and Uncertainty"/>
+  <img src="https://img.shields.io/badge/Human--AI_Decision-5B8CFF?style=flat-square" alt="Human-AI Decision"/>
+  <img src="https://img.shields.io/badge/Reliable_Decision_Making-00C2A8?style=flat-square" alt="Reliable Decision Making"/>
 </p>
 
-<p align="left"><strong>〈 Scientific Computing & Tools 〉</strong></p>
+<h3>🧩 TECH STACK</h3>
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="45" title="NumPy" alt="NumPy"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="45" title="Pandas" alt="Pandas"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="45" title="Matplotlib" alt="Matplotlib"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" title="Git" alt="Git"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="45" title="Jupyter" alt="Jupyter"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" width="45" title="LaTeX" alt="LaTeX"/>
-</p>
+<p><strong>Programming & Machine Learning</strong></p>
 
 <p align="left">
-  <sub>NumPy &nbsp;&nbsp;&nbsp;&nbsp; Pandas &nbsp;&nbsp;&nbsp;&nbsp; Matplotlib &nbsp;&nbsp;&nbsp;&nbsp; Git &nbsp;&nbsp;&nbsp;&nbsp; Jupyter &nbsp;&nbsp;&nbsp;&nbsp; LaTeX</sub>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" height="42" title="Python" alt="Python"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="42" height="42" title="Java" alt="Java"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="42" height="42" title="PyTorch" alt="PyTorch"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="42" height="42" title="Scikit-learn" alt="Scikit-learn"/>
 </p>
+
+<p><strong>Scientific Computing & Tools</strong></p>
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="42" height="42" title="NumPy" alt="NumPy"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="42" height="42" title="Pandas" alt="Pandas"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" height="42" title="Git" alt="Git"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="42" height="42" title="Jupyter" alt="Jupyter"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" width="42" height="42" title="LaTeX" alt="LaTeX"/>
+</p>
+
 
 
 </div>
