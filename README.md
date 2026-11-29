@@ -39,33 +39,34 @@
 
 <table width="100%">
 <tr>
-<td width="40%" valign="top" align="left">
+<td width="45%" valign="top">
 
-<sub><strong>01 / PROGRAMMING & ML</strong></sub>
+<strong>Programming & ML</strong>
 
 <p>
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/python.png" height="38" title="Python" alt="Python"/>
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/java.png" height="38" title="Java" alt="Java"/>
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pytorch.png" height="38" title="PyTorch" alt="PyTorch"/>
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/python.png" height="38" title="Python" alt="Python"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/java.png" height="38" title="Java" alt="Java"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pytorch.png" height="38" title="PyTorch" alt="PyTorch"/>&nbsp;
 <img src="https://www.dashboardicons.com/api/icons/external/simpleicons/scikitlearn/brand.png" height="38" title="Scikit-learn" alt="Scikit-learn"/>
 </p>
 
 </td>
-<td width="60%" valign="top" align="left">
+<td width="55%" valign="top">
 
-<sub><strong>02 / SCIENTIFIC COMPUTING & TOOLS</strong></sub>
+<strong>Scientific Computing & Tools</strong>
 
 <p>
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/NumPy_logo_2020.svg/330px-NumPy_logo_2020.svg.png" height="30" title="NumPy" alt="NumPy"/>
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Pandas_mark.svg/250px-Pandas_mark.svg.png" height="38" title="Pandas" alt="Pandas"/>
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/git.png" height="38" title="Git" alt="Git"/>
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jupyter.png" height="38" title="Jupyter" alt="Jupyter"/>
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/LaTeX_logo.svg/330px-LaTeX_logo.svg.png" height="26" title="LaTeX" alt="LaTeX"/>
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/NumPy_logo_2020.svg/330px-NumPy_logo_2020.svg.png" width="70" title="NumPy" alt="NumPy"/>&nbsp;
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Pandas_mark.svg/250px-Pandas_mark.svg.png" height="38" title="Pandas" alt="Pandas"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/git.png" height="38" title="Git" alt="Git"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jupyter.png" height="38" title="Jupyter" alt="Jupyter"/>&nbsp;
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/LaTeX_logo.svg/330px-LaTeX_logo.svg.png" width="58" title="LaTeX" alt="LaTeX"/>
 </p>
 
 </td>
 </tr>
 </table>
+
 
 
 <h3> 💻 SELECTED PROJECTS</h3>
