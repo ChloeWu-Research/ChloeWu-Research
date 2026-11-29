@@ -109,8 +109,6 @@ My research interests lie at the intersection of trustworthy AI and decision sci
 </tr>
 </table>
 
-<sub>Research portfolio under development.</sub>
-
 
 <div align="center">
 
