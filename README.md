@@ -22,7 +22,7 @@
 </div>
 
 
-<h3>🔬 RESEARCH INTERESTS</h3>
+<h3><strong>🔬 RESEARCH INTERESTS</h3>
 <hr>
 
 <p align="left">
