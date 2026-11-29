@@ -33,30 +33,34 @@
   <img src="https://img.shields.io/badge/Reliable_Decision_Making-00C2A8?style=flat-square" alt="Reliable Decision Making"/>
 </p>
 
-
-<h3>🔧 TOOLS &amp; WORKFLOW</h3>
+<p><strong>🔧 TECHNICAL SKILLS</strong></p>
 <hr>
 
-<p>
-  <strong>Development</strong>&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/python.png" height="24" alt="Python" title="Python">
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/java.png" height="24" alt="Java" title="Java">
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/git.png" height="24" alt="Git" title="Git">
-</p>
-
-<p>
-  <strong>ML &amp; Data</strong>&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pytorch.png" height="24" alt="PyTorch" title="PyTorch">
-  <img src="https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/doc/logos/scikit-learn-logo.png" height="24" alt="scikit-learn" title="scikit-learn">
-  <img src="https://img.icons8.com/color/48/numpy.png" height="24" alt="NumPy" title="NumPy">
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Pandas_mark.svg/250px-Pandas_mark.svg.png" height="24" alt="pandas" title="pandas">
-</p>
-
-<p>
-  <strong>Research Workflow</strong>&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jupyter.png" height="24" alt="Jupyter" title="Jupyter">
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/LaTeX_logo.svg/330px-LaTeX_logo.svg.png" height="24" alt="LaTeX" title="LaTeX">
-</p>
+<table>
+  <tr>
+    <td align="left">
+      <strong>Languages</strong><br>
+      Python · Java<br>
+      <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/python.png" height="18" alt="" title="Python">
+      <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/java.png" height="18" alt="" title="Java">
+    </td>
+    <td align="left">
+      <strong>ML &amp; Scientific Computing</strong><br>
+      PyTorch · scikit-learn · NumPy · pandas<br>
+      <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pytorch.png" height="18" alt="" title="PyTorch">
+      <img src="https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/doc/logos/scikit-learn-logo.png" height="18" alt="" title="scikit-learn">
+      <img src="https://img.icons8.com/color/48/numpy.png" height="18" alt="" title="NumPy">
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Pandas_mark.svg/250px-Pandas_mark.svg.png" height="18" alt="" title="pandas">
+    </td>
+    <td align="left">
+      <strong>Workflow</strong><br>
+      Git · Jupyter · LaTeX<br>
+      <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/git.png" height="18" alt="" title="Git">
+      <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jupyter.png" height="18" alt="" title="Jupyter">
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/LaTeX_logo.svg/330px-LaTeX_logo.svg.png" height="18" alt="" title="LaTeX">
+    </td>
+  </tr>
+</table>
 
 </details>
 <p><strong> 💻 SELECTED PROJECTS<strong><p>
