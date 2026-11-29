@@ -33,27 +33,61 @@
   <img src="https://img.shields.io/badge/Reliable_Decision_Making-00C2A8?style=flat-square" alt="Reliable Decision Making"/>
 </p>
 
-<h3> 🔧 TECH STACK</h3>
-<hr>
+<h3>Tech Stack</h3>
 
-<p><strong>Programming & Machine Learning</strong></p>
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/python.png" height="45" title="Python" alt="Python"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/java.png" height="45" title="Java" alt="Java"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pytorch.png" height="45" title="PyTorch" alt="PyTorch"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://www.dashboardicons.com/api/icons/external/simpleicons/scikitlearn/brand.png" height="45" title="Scikit-learn" alt="Scikit-learn"/>
-</p>
-
-<p><strong>Scientific Computing & Tools</strong></p>
-
-<p align="left">
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/NumPy_logo_2020.svg/330px-NumPy_logo_2020.svg.png" height="40" title="NumPy" alt="NumPy"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Pandas_mark.svg/250px-Pandas_mark.svg.png" height="45" title="Pandas" alt="Pandas"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/git.png" height="45" title="Git" alt="Git"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jupyter.png" height="45" title="Jupyter" alt="Jupyter"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/LaTeX_logo.svg/330px-LaTeX_logo.svg.png" height="32" title="LaTeX" alt="LaTeX"/>
-</p>
+<table>
+  <thead>
+    <tr>
+      <th align="center" width="33%">Development</th>
+      <th align="center" width="34%">ML &amp; Scientific Computing</th>
+      <th align="center" width="33%">Data &amp; Research</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="36" height="36" alt=""><br>
+        <sub>Python</sub>
+      </td>
+      <td align="center">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="36" height="36" alt=""><br>
+        <sub>PyTorch</sub>
+      </td>
+      <td align="center">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="36" height="36" alt=""><br>
+        <sub>pandas</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="36" height="36" alt=""><br>
+        <sub>Java</sub>
+      </td>
+      <td align="center">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="36" height="36" alt=""><br>
+        <sub>scikit-learn</sub>
+      </td>
+      <td align="center">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="36" height="36" alt=""><br>
+        <sub>Jupyter</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="36" height="36" alt=""><br>
+        <sub>Git</sub>
+      </td>
+      <td align="center">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="36" height="36" alt=""><br>
+        <sub>NumPy</sub>
+      </td>
+      <td align="center">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/latex/latex-original.svg" width="36" height="36" alt=""><br>
+        <sub>LaTeX</sub>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <h3> 💻 SELECTED PROJECTS</h3>
 <hr>
