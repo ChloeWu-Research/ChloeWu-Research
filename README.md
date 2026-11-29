@@ -22,7 +22,7 @@
 </div>
 
 
-<h3>🔬 RESEARCH INTERESTS</h3>
+<p><strong>🔬 RESEARCH INTERESTS</strong></p>
 <hr>
 
 <p align="left">
@@ -33,22 +33,25 @@
   <img src="https://img.shields.io/badge/Reliable_Decision_Making-00C2A8?style=flat-square" alt="Reliable Decision Making"/>
 </p>
 
+<details>
+<summary>Tools &amp; workflow</summary>
+
 <p>
-  I work with
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/python.png" height="16" alt="">&nbsp;Python and
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/java.png" height="16" alt="">&nbsp;Java.
-  For machine learning I use
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pytorch.png" height="16" alt="">&nbsp;PyTorch and
-  <img src="https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/doc/logos/scikit-learn-logo.png" height="16" alt="">&nbsp;scikit-learn,
-  with <img src="https://img.icons8.com/color/48/numpy.png" height="16" alt="">&nbsp;NumPy and
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Pandas_mark.svg/250px-Pandas_mark.svg.png" height="16" alt="">&nbsp;pandas for scientific computing and data analysis.
-  My workflow includes
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/git.png" height="16" alt="">&nbsp;Git for version control,
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jupyter.png" height="16" alt="">&nbsp;Jupyter for experiments, and
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/LaTeX_logo.svg/330px-LaTeX_logo.svg.png" height="16" alt="">&nbsp;LaTeX for technical writing.
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/python.png" height="24" alt="Python" title="Python">
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/java.png" height="24" alt="Java" title="Java">
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/git.png" height="24" alt="Git" title="Git">
+  &nbsp;·&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pytorch.png" height="24" alt="PyTorch" title="PyTorch">
+  <img src="https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/doc/logos/scikit-learn-logo.png" height="24" alt="scikit-learn" title="scikit-learn">
+  <img src="https://img.icons8.com/color/48/numpy.png" height="24" alt="NumPy" title="NumPy">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Pandas_mark.svg/250px-Pandas_mark.svg.png" height="24" alt="pandas" title="pandas">
+  &nbsp;·&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jupyter.png" height="24" alt="Jupyter" title="Jupyter">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/LaTeX_logo.svg/330px-LaTeX_logo.svg.png" height="24" alt="LaTeX" title="LaTeX">
 </p>
 
-<h3> 💻 SELECTED PROJECTS</h3>
+</details>
+<p><strong> 💻 SELECTED PROJECTS<strong><p>
 <hr>
 
 <table>
