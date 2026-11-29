@@ -21,8 +21,9 @@
 
 </div>
 
-
-<hr>
+<p align="center">
+  <img src="https://placehold.co/80x3/5B8CFF/5B8CFF.png" width="80" height="3" alt=""/>
+</p>
 
 <h3>🔬 RESEARCH INTERESTS</h3>
 <hr>
