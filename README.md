@@ -40,14 +40,12 @@ My research interests lie at the intersection of trustworthy AI and decision sci
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/python.png" height="20" align="absmiddle" alt="Python" title="Python">&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/java.png" height="20" align="absmiddle" alt="Java" title="Java">
   &emsp;
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <strong>ML &amp; Data</strong>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pytorch.png" height="20" align="absmiddle" alt="PyTorch" title="PyTorch">&nbsp;
   <img src="https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/doc/logos/scikit-learn-logo.png" height="20" align="absmiddle" alt="scikit-learn" title="scikit-learn">&nbsp;
   <img src="https://img.icons8.com/color/48/numpy.png" height="20" align="absmiddle" alt="NumPy" title="NumPy">&nbsp;
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Pandas_mark.svg/250px-Pandas_mark.svg.png" height="20" align="absmiddle" alt="pandas" title="pandas">
   &emsp;
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <strong>Workflow</strong>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/git.png" height="20" align="absmiddle" alt="Git" title="Git">&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jupyter.png" height="20" align="absmiddle" alt="Jupyter" title="Jupyter">&nbsp;
