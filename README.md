@@ -23,19 +23,18 @@
 </div>
 
 
-<h3>🌌 RESEARCH INTERESTS</h3>
+
+<h3 align="left">🌌 RESEARCH INTERESTS</h3>
 
 <p align="left">
   <img src="https://img.shields.io/badge/Trustworthy_AI-5B8CFF?style=flat-square" alt="Trustworthy AI"/>
   <img src="https://img.shields.io/badge/Preference_Learning-00C2A8?style=flat-square" alt="Preference Learning"/>
-  <img src="https://img.shields.io/badge/Robustness_%26_Uncertainty-FFB703?style=flat-square" alt="Robustness and Uncertainty"/>
+  <img src="https://img.shields.io/badge/Robustness_%26_Uncertainty-FFB703?style=flat-square" alt="Robustness & Uncertainty"/>
   <img src="https://img.shields.io/badge/Human--AI_Decision-5B8CFF?style=flat-square" alt="Human-AI Decision"/>
   <img src="https://img.shields.io/badge/Reliable_Decision_Making-00C2A8?style=flat-square" alt="Reliable Decision Making"/>
 </p>
 
-
-
-<h3>🧩 TECH STACK</h3>
+<h3 align="left">🧩 TECH STACK</h3>
 
 <p><strong>Programming & Machine Learning</strong></p>
 
@@ -56,64 +55,61 @@
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/LaTeX_logo.svg/330px-LaTeX_logo.svg.png" height="32" title="LaTeX" alt="LaTeX"/>
 </p>
 
-
-
-</div>
-
-<p><strong>📂 SELECTED PROJECTS</strong></p>
+<h3 align="left">📂 SELECTED PROJECTS</h3>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🔮 Trustworthy Preference Learning**
+<strong>🔮 Trustworthy Preference Learning</strong>
 
-Training neural preference models and evaluating uncertainty and robustness.
+<p>Training neural preference models and evaluating uncertainty and robustness.</p>
 
-![AI](https://img.shields.io/badge/PyTorch_%7C_Reliable_AI-5B8CFF?style=flat-square)
+<img src="https://img.shields.io/badge/PyTorch_%7C_Reliable_AI-5B8CFF?style=flat-square" alt="Reliable AI"/>
 
-<sub>Planned · Independent Project</sub>
+<p><sub>Planned · Independent Project</sub></p>
 
 </td>
 <td width="50%" valign="top">
 
-**🤖 Machine Learning for Optimization**
+<strong>🤖 Machine Learning for Optimization</strong>
 
-Exploring differentiable optimization, unfolded solvers, and graph neural networks.
+<p>Exploring differentiable optimization, unfolded solvers, and graph neural networks.</p>
 
-![OR](https://img.shields.io/badge/PyTorch_%7C_Optimization-00C2A8?style=flat-square)
+<img src="https://img.shields.io/badge/PyTorch_%7C_Optimization-00C2A8?style=flat-square" alt="Optimization"/>
 
-<sub>Course Project</sub>
+<p><sub>Course Project</sub></p>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**📚 Wikipedia Revert Prediction**
+<strong>📚 Wikipedia Revert Prediction</strong>
 
-Predicting edit reverts using machine learning on imbalanced data.
+<p>Predicting edit reverts using machine learning on imbalanced data.</p>
 
-![ML](https://img.shields.io/badge/Scikit--learn_%7C_ML-FFB703?style=flat-square)
+<img src="https://img.shields.io/badge/Scikit--learn_%7C_ML-5B8CFF?style=flat-square" alt="Machine Learning"/>
 
-<sub>Academic Project</sub>
+<p><sub>Academic Project</sub></p>
 
 </td>
 <td width="50%" valign="top">
 
-**🧩 Multiobjective Decision-Making**
+<strong>🧩 Multiobjective Decision-Making</strong>
 
-Exploring multiobjective optimization and decision-making under uncertainty.
+<p>Exploring multiobjective optimization and decision-making under uncertainty.</p>
 
-![Optimization](https://img.shields.io/badge/Optimization_%7C_Decision-5B8CFF?style=flat-square)
+<img src="https://img.shields.io/badge/Optimization_%7C_Uncertainty-FFB703?style=flat-square" alt="Optimization and Uncertainty"/>
 
-<sub>Planned · Independent Project</sub>
+<p><sub>Planned · Independent Project</sub></p>
 
 </td>
 </tr>
 </table>
 
 <sub>Research portfolio under development.</sub>
+
 
 <div align="center">
 
