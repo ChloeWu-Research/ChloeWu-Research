@@ -26,8 +26,8 @@
   <img src="https://placehold.co/1200x10/D0D7DE/D0D7DE/png"
        width="100%" height="1" align="top" alt="">
 </div>
-<p>
-My research interests lie at the intersection of <strong>trustworthy AI</strong> and <strong>decision science</strong>, with a focus on preference learning, robustness under uncertainty, and reliable human–AI decision-making.
+<p align="left">
+My research interests lie at the intersection of trustworthy AI and decision science, with a focus on preference learning, robustness under uncertainty, and reliable human–AI decision-making.
 </p>
 
 <div align="left">
