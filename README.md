@@ -34,18 +34,26 @@
 </p>
 
 
-<p><strong>🔧 TOOLS &amp; WORKFLOW<strong><p>
+<h3>🔧 TOOLS &amp; WORKFLOW</h3>
 <hr>
+
 <p>
+  <strong>Development</strong>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/python.png" height="24" alt="Python" title="Python">
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/java.png" height="24" alt="Java" title="Java">
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/git.png" height="24" alt="Git" title="Git">
-  &nbsp;·&nbsp;
+</p>
+
+<p>
+  <strong>ML &amp; Data</strong>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pytorch.png" height="24" alt="PyTorch" title="PyTorch">
   <img src="https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/doc/logos/scikit-learn-logo.png" height="24" alt="scikit-learn" title="scikit-learn">
   <img src="https://img.icons8.com/color/48/numpy.png" height="24" alt="NumPy" title="NumPy">
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Pandas_mark.svg/250px-Pandas_mark.svg.png" height="24" alt="pandas" title="pandas">
-  &nbsp;·&nbsp;
+</p>
+
+<p>
+  <strong>Research Workflow</strong>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jupyter.png" height="24" alt="Jupyter" title="Jupyter">
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/LaTeX_logo.svg/330px-LaTeX_logo.svg.png" height="24" alt="LaTeX" title="LaTeX">
 </p>
