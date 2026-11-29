@@ -33,9 +33,11 @@
   <img src="https://img.shields.io/badge/Reliable_Decision_Making-00C2A8?style=flat-square" alt="Reliable Decision Making"/>
 </p>
 
-<p><strong>🔧 TECH STACK</strong></p>
-<hr>
-
+<div align="left">
+  <strong>🔧 TECH STACK</strong><br>
+  <img src="https://placehold.co/1200x10/D0D7DE/D0D7DE/png"
+       width="100%" height="1" align="top" alt="">
+</div>
 <p>
   <strong>Languages</strong>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/python.png" height="20" align="absmiddle" alt="Python" title="Python">&nbsp;
