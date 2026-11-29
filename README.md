@@ -24,7 +24,6 @@
 
 <p><strong>🔬 RESEARCH INTERESTS</strong></p>
 <hr>
-
 <p align="left">
   <img src="https://img.shields.io/badge/Trustworthy_AI-5B8CFF?style=flat-square" alt="Trustworthy AI"/>
   <img src="https://img.shields.io/badge/Preference_Learning-00C2A8?style=flat-square" alt="Preference Learning"/>
