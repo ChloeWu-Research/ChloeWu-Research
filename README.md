@@ -10,25 +10,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=5B8CFF&center=true&vCenter=true&width=680&height=65&lines=Curiosity+Drives+Research;Learning+to+Think+in+Algorithms;From+Questions+to+Discoveries;Small+Steps%2C+Big+Ideas" alt="Typing SVG"/>
 
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%235B8CFF" width="18" alt="Research"/>
-      <strong>Research Mode</strong>
-      &nbsp;&nbsp;•&nbsp;&nbsp;
-      <img src="https://api.iconify.design/lucide/map-pin.svg?color=%2300C2A8" width="18" alt="Location"/>
-      <strong>Université Paris Dauphine–PSL</strong>
-      &nbsp;&nbsp;•&nbsp;&nbsp;
-      <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23FFB703" width="18" alt="Level"/>
-      <strong>Master 2</strong>
-    </td>
-  </tr>
-</table>
-
-
-</div>
-
-
 <p align="center">
   <strong> M2 student in Modeling, Optimization, Decision and Organization (MODO) · Decision Making</strong><br>
 </p>
