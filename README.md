@@ -19,11 +19,11 @@
   with the goal of pursuing a PhD.
 </p>
 
+<div>
+  <strong>🔬 RESEARCH INTERESTS</strong><br>
+  <img src="https://placehold.co/1200x10/D0D7DE/D0D7DE/png"
+       width="100%" height="1" align="top" alt="">
 </div>
-
-
-<p><strong>🔬 RESEARCH INTERESTS</strong></p>
-<hr>
 <p align="left">
   <img src="https://img.shields.io/badge/Trustworthy_AI-5B8CFF?style=flat-square" alt="Trustworthy AI"/>
   <img src="https://img.shields.io/badge/Preference_Learning-00C2A8?style=flat-square" alt="Preference Learning"/>
