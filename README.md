@@ -33,61 +33,20 @@
   <img src="https://img.shields.io/badge/Reliable_Decision_Making-00C2A8?style=flat-square" alt="Reliable Decision Making"/>
 </p>
 
-<h3>Tech Stack</h3>
-
-<table>
-  <thead>
-    <tr>
-      <th align="center" width="33%">Development</th>
-      <th align="center" width="34%">ML &amp; Scientific Computing</th>
-      <th align="center" width="33%">Data &amp; Research</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="36" height="36" alt=""><br>
-        <sub>Python</sub>
-      </td>
-      <td align="center">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="36" height="36" alt=""><br>
-        <sub>PyTorch</sub>
-      </td>
-      <td align="center">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="36" height="36" alt=""><br>
-        <sub>pandas</sub>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="36" height="36" alt=""><br>
-        <sub>Java</sub>
-      </td>
-      <td align="center">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="36" height="36" alt=""><br>
-        <sub>scikit-learn</sub>
-      </td>
-      <td align="center">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="36" height="36" alt=""><br>
-        <sub>Jupyter</sub>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="36" height="36" alt=""><br>
-        <sub>Git</sub>
-      </td>
-      <td align="center">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="36" height="36" alt=""><br>
-        <sub>NumPy</sub>
-      </td>
-      <td align="center">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/latex/latex-original.svg" width="36" height="36" alt=""><br>
-        <sub>LaTeX</sub>
-      </td>
-    </tr>
-  </tbody>
-</table>
+<p>
+  I work with
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/python.png" height="16" alt="">&nbsp;Python and
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/java.png" height="16" alt="">&nbsp;Java.
+  For machine learning I use
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pytorch.png" height="16" alt="">&nbsp;PyTorch and
+  <img src="https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/doc/logos/scikit-learn-logo.png" height="16" alt="">&nbsp;scikit-learn,
+  with <img src="https://img.icons8.com/color/48/numpy.png" height="16" alt="">&nbsp;NumPy and
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Pandas_mark.svg/250px-Pandas_mark.svg.png" height="16" alt="">&nbsp;pandas for scientific computing and data analysis.
+  My workflow includes
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/git.png" height="16" alt="">&nbsp;Git for version control,
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jupyter.png" height="16" alt="">&nbsp;Jupyter for experiments, and
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/LaTeX_logo.svg/330px-LaTeX_logo.svg.png" height="16" alt="">&nbsp;LaTeX for technical writing.
+</p>
 
 <h3> 💻 SELECTED PROJECTS</h3>
 <hr>
