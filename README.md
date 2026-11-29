@@ -47,6 +47,7 @@ My research interests lie at the intersection of trustworthy AI and decision sci
   <img src="https://img.icons8.com/color/48/numpy.png" height="20" align="absmiddle" alt="NumPy" title="NumPy">&nbsp;
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Pandas_mark.svg/250px-Pandas_mark.svg.png" height="20" align="absmiddle" alt="pandas" title="pandas">
   &emsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <strong>Workflow</strong>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/git.png" height="20" align="absmiddle" alt="Git" title="Git">&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jupyter.png" height="20" align="absmiddle" alt="Jupyter" title="Jupyter">&nbsp;
