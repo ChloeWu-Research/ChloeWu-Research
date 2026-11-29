@@ -19,12 +19,13 @@
   with the goal of pursuing a PhD.
 </p>
 
-
 </div>
 
+<br>
 
+<hr>
 
-<h3> 🔬 RESEARCH INTERESTS</h3>
+<h3>🔬 RESEARCH INTERESTS</h3>
 <hr>
 
 <p align="left">
