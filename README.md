@@ -37,36 +37,24 @@
 <h3>🔧 TECH STACK</h3>
 <hr>
 
-<table width="100%">
-<tr>
-<td width="45%" valign="top">
+<p align="left">
+  <sub><strong>PROGRAMMING & ML</strong></sub>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/python.png" height="35" title="Python" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/java.png" height="35" title="Java" alt="Java"/>
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pytorch.png" height="35" title="PyTorch" alt="PyTorch"/>
+  <img src="https://www.dashboardicons.com/api/icons/external/simpleicons/scikitlearn/brand.png" height="35" title="Scikit-learn" alt="Scikit-learn"/>
 
-<strong>Programming & ML</strong>
+  &emsp;&emsp;
 
-<p>
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/python.png" height="38" title="Python" alt="Python"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/java.png" height="38" title="Java" alt="Java"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pytorch.png" height="38" title="PyTorch" alt="PyTorch"/>&nbsp;
-<img src="https://www.dashboardicons.com/api/icons/external/simpleicons/scikitlearn/brand.png" height="38" title="Scikit-learn" alt="Scikit-learn"/>
+  <sub><strong>SCIENTIFIC TOOLS</strong></sub>
+  &nbsp;&nbsp;
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/NumPy_logo_2020.svg/330px-NumPy_logo_2020.svg.png" height="27" title="NumPy" alt="NumPy"/>
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Pandas_mark.svg/250px-Pandas_mark.svg.png" height="35" title="Pandas" alt="Pandas"/>
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/git.png" height="35" title="Git" alt="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jupyter.png" height="35" title="Jupyter" alt="Jupyter"/>
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/LaTeX_logo.svg/330px-LaTeX_logo.svg.png" height="24" title="LaTeX" alt="LaTeX"/>
 </p>
-
-</td>
-<td width="55%" valign="top">
-
-<strong>Scientific Computing & Tools</strong>
-
-<p>
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/NumPy_logo_2020.svg/330px-NumPy_logo_2020.svg.png" width="70" title="NumPy" alt="NumPy"/>&nbsp;
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Pandas_mark.svg/250px-Pandas_mark.svg.png" height="38" title="Pandas" alt="Pandas"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/git.png" height="38" title="Git" alt="Git"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jupyter.png" height="38" title="Jupyter" alt="Jupyter"/>&nbsp;
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/LaTeX_logo.svg/330px-LaTeX_logo.svg.png" width="58" title="LaTeX" alt="LaTeX"/>
-</p>
-
-</td>
-</tr>
-</table>
-
 
 
 <h3> 💻 SELECTED PROJECTS</h3>
