@@ -33,8 +33,6 @@
   <img src="https://img.shields.io/badge/Reliable_Decision_Making-00C2A8?style=flat-square" alt="Reliable Decision Making"/>
 </p>
 
-<details>
-<summary>Tools &amp; workflow</summary>
 
 <p><strong>🔧 TOOLS &amp; WORKFLOW<strong><p>
 <hr>
