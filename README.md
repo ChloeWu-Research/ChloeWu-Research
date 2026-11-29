@@ -24,7 +24,7 @@
 
 
 
-<h3> RESEARCH INTERESTS</h3>
+<h3> 🔬 RESEARCH INTERESTS</h3>
 <hr>
 
 <p align="left">
@@ -36,7 +36,7 @@
 </p>
 
 
-<h3> TECH STACK</h3>
+<h3> 🔧 TECH STACK</h3>
 <hr>
 
 <p><strong>Programming & Machine Learning</strong></p>
@@ -59,7 +59,7 @@
 </p>
 
 
-<h3> SELECTED PROJECTS</h3>
+<h3> 💻 SELECTED PROJECTS</h3>
 <hr>
 
 <table>
