@@ -26,12 +26,8 @@
   <img src="https://placehold.co/1200x10/D0D7DE/D0D7DE/png"
        width="100%" height="1" align="top" alt="">
 </div>
-<p align="left">
-  <img src="https://img.shields.io/badge/Trustworthy_AI-5B8CFF?style=flat-square" alt="Trustworthy AI"/>
-  <img src="https://img.shields.io/badge/Preference_Learning-00C2A8?style=flat-square" alt="Preference Learning"/>
-  <img src="https://img.shields.io/badge/Robustness_%26_Uncertainty-FFB703?style=flat-square" alt="Robustness & Uncertainty"/>
-  <img src="https://img.shields.io/badge/Human--AI_Decision-5B8CFF?style=flat-square" alt="Human-AI Decision"/>
-  <img src="https://img.shields.io/badge/Reliable_Decision_Making-00C2A8?style=flat-square" alt="Reliable Decision Making"/>
+<p>
+My research interests lie at the intersection of <strong>trustworthy AI</strong> and <strong>decision science</strong>, with a focus on preference learning, robustness under uncertainty, and reliable human–AI decision-making.
 </p>
 
 <div align="left">
