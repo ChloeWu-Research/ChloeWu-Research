@@ -22,52 +22,50 @@
 
 </div>
 
-<p><strong>🌌 RESEARCH INTERESTS</strong></p>
 
+<h3 align="left">🌌 RESEARCH INTERESTS</h3>
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Trustworthy_AI-5B8CFF?style=for-the-badge" alt="Trustworthy AI"/>
+  <img src="https://img.shields.io/badge/Preference_Learning-00C2A8?style=for-the-badge" alt="Preference Learning"/>
+  <img src="https://img.shields.io/badge/Robustness_%26_Uncertainty-FFB703?style=for-the-badge" alt="Robustness & Uncertainty"/>
+</p>
 
-<div align="center">
+<p align="left">
+  <img src="https://img.shields.io/badge/Human--AI_Decision-5B8CFF?style=for-the-badge" alt="Human-AI Decision"/>
+  <img src="https://img.shields.io/badge/Reliable_Decision_Making-00C2A8?style=for-the-badge" alt="Reliable Decision Making"/>
+</p>
 
-![Trustworthy AI](https://img.shields.io/badge/Trustworthy_AI-5B8CFF?style=for-the-badge)
-![Preference](https://img.shields.io/badge/Preference_Learning-00C2A8?style=for-the-badge)
-![Robustness](https://img.shields.io/badge/Robustness_%26_Uncertainty-FFB703?style=for-the-badge)
+<h3 align="left">🛠️ TECH STACK</h3>
 
-![Human AI](https://img.shields.io/badge/Human--AI_Decision-5B8CFF?style=for-the-badge)
-![Decision](https://img.shields.io/badge/Reliable_Decision_Making-00C2A8?style=for-the-badge)
+<p align="left"><strong>〈 Programming & Machine Learning 〉</strong></p>
 
-</div>
-
-
-<p><strong> 🔧 TECH STACK</strong></p>
-
-<div align="center">
-
-<p><strong>〈 Programming & Machine Learning 〉</strong></p>
-
-<p>
+<p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" title="Python" alt="Python"/>&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" title="Java" alt="Java"/>&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="45" title="PyTorch" alt="PyTorch"/>&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="45" title="Scikit-learn" alt="Scikit-learn"/>
 </p>
 
-<p>
+<p align="left">
   <sub>Python &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Java &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; PyTorch &nbsp;&nbsp;&nbsp;&nbsp; Scikit-learn</sub>
 </p>
 
-<p><strong>〈 Scientific Computing & Tools 〉</strong></p>
+<p align="left"><strong>〈 Scientific Computing & Tools 〉</strong></p>
 
-<p>
+<p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="45" title="NumPy" alt="NumPy"/>&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="45" title="Pandas" alt="Pandas"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="45" title="Matplotlib" alt="Matplotlib"/>&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" title="Git" alt="Git"/>&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="45" title="Jupyter" alt="Jupyter"/>&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" width="45" title="LaTeX" alt="LaTeX"/>
 </p>
 
-<p>
-  <sub>NumPy &nbsp;&nbsp;&nbsp;&nbsp; Pandas &nbsp;&nbsp;&nbsp;&nbsp; Git &nbsp;&nbsp;&nbsp;&nbsp; Jupyter &nbsp;&nbsp;&nbsp;&nbsp; LaTeX</sub>
+<p align="left">
+  <sub>NumPy &nbsp;&nbsp;&nbsp;&nbsp; Pandas &nbsp;&nbsp;&nbsp;&nbsp; Matplotlib &nbsp;&nbsp;&nbsp;&nbsp; Git &nbsp;&nbsp;&nbsp;&nbsp; Jupyter &nbsp;&nbsp;&nbsp;&nbsp; LaTeX</sub>
 </p>
+
 
 </div>
 
