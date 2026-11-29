@@ -39,7 +39,7 @@
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top" align="left">
+<td width="40%" valign="top" align="left">
 
 <sub><strong>01 / PROGRAMMING & ML</strong></sub>
 
@@ -51,7 +51,7 @@
 </p>
 
 </td>
-<td width="50%" valign="top" align="left">
+<td width="60%" valign="top" align="left">
 
 <sub><strong>02 / SCIENTIFIC COMPUTING & TOOLS</strong></sub>
 
