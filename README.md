@@ -24,7 +24,8 @@
 
 
 
-### RESEARCH INTERESTS
+<h3> RESEARCH INTERESTS</h3>
+<hr>
 
 <p align="left">
   <img src="https://img.shields.io/badge/Trustworthy_AI-5B8CFF?style=flat-square" alt="Trustworthy AI"/>
@@ -35,7 +36,8 @@
 </p>
 
 
-### TECH STACK
+<h3> TECH STACK</h3>
+<hr>
 
 <p><strong>Programming & Machine Learning</strong></p>
 
@@ -57,7 +59,8 @@
 </p>
 
 
-### SELECTED PROJECTS
+<h3> SELECTED PROJECTS</h3>
+<hr>
 
 <table>
 <tr>
