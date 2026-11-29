@@ -35,7 +35,7 @@ My research interests lie at the intersection of trustworthy AI and decision sci
   <img src="https://placehold.co/1200x10/D0D7DE/D0D7DE/png"
        width="100%" height="1" align="top" alt="">
 </div>
-<p>
+<p align="left">
   <strong>Languages</strong>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/python.png" height="20" align="absmiddle" alt="Python" title="Python">&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/java.png" height="20" align="absmiddle" alt="Java" title="Java">
