@@ -36,6 +36,8 @@
 <details>
 <summary>Tools &amp; workflow</summary>
 
+<p><strong>🔧 TOOLS &amp; WORKFLOW<strong><p>
+<hr>
 <p>
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/python.png" height="24" alt="Python" title="Python">
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/java.png" height="24" alt="Java" title="Java">
