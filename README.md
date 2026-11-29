@@ -24,7 +24,7 @@
 
 
 
-<h3 align="left">🌌 RESEARCH INTERESTS</h3>
+## RESEARCH INTERESTS
 
 <p align="left">
   <img src="https://img.shields.io/badge/Trustworthy_AI-5B8CFF?style=flat-square" alt="Trustworthy AI"/>
@@ -34,7 +34,8 @@
   <img src="https://img.shields.io/badge/Reliable_Decision_Making-00C2A8?style=flat-square" alt="Reliable Decision Making"/>
 </p>
 
-<h3 align="left">🧩 TECH STACK</h3>
+
+## TECH STACK
 
 <p><strong>Programming & Machine Learning</strong></p>
 
@@ -55,7 +56,8 @@
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/LaTeX_logo.svg/330px-LaTeX_logo.svg.png" height="32" title="LaTeX" alt="LaTeX"/>
 </p>
 
-<h3 align="left">📂 SELECTED PROJECTS</h3>
+
+## SELECTED PROJECTS
 
 <table>
 <tr>
