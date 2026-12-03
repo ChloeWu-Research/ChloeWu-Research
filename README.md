@@ -11,14 +11,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=5B8CFF&center=true&vCenter=true&width=680&height=65&lines=Turning+Questions+into+Research;Thinking+in+Models+and+Algorithms;Learning%2C+Building%2C+Exploring" alt="Typing SVG"/>
 
 
-<p align="center">
-  <strong> M2 student in Modeling, Optimization, Decision and Organization (MODO) · Decision Making</strong><br>
-</p>
-
-<p align="center">
-  🚀 Seeking a 5–6 month research internship from March 2027,
-  with the goal of pursuing a PhD.
-</p>
 
 <div>
 <div align="left">
